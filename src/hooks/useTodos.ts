@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { loadTodos, saveTodos } from "../lib/storage";
+import { createTodo } from "../lib/todo";
 import type { Todo } from "../types";
 
 export function useTodos() {
@@ -10,12 +11,9 @@ export function useTodos() {
   }, [todos]);
 
   const addTodo = (title: string) => {
-    const trimmed = title.trim();
-    if (!trimmed) return;
-    setTodos((prev) => [
-      ...prev,
-      { id: crypto.randomUUID(), title: trimmed, completed: false, createdAt: Date.now() },
-    ]);
+    const todo = createTodo(title);
+    if (!todo) return;
+    setTodos((prev) => [...prev, todo]);
   };
 
   const updateTodo = (id: string, title: string) => {

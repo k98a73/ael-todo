@@ -8,6 +8,7 @@ export function loadTodos(): Todo[] {
     if (!raw) return [];
     const parsed: unknown = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];
+    // @ael-label todo-shape-guard
     return parsed.filter(
       (t): t is Todo =>
         typeof t === "object" &&
@@ -23,5 +24,9 @@ export function loadTodos(): Todo[] {
 }
 
 export function saveTodos(todos: Todo[]): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(todos));
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(todos));
+  } catch {
+    // Persist is best-effort: a full or blocked localStorage loses the change on reload.
+  }
 }
