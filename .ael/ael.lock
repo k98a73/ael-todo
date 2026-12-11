@@ -1,0 +1,87 @@
+{
+  "entities": {
+    "invariant.no_blank_titles": {
+      "verifier_symbols": {
+        "src::lib::todo.test::create_todo::rejects_blank_or_whitespace_titles": {
+          "file": "src/lib/todo.test.ts",
+          "body_hash": "7481b64fde375041fdd5c444d8beb5f136d86ea85dee998d6345fac2ba0b5e9d"
+        }
+      }
+    },
+    "invariant.todos_persist_roundtrip": {
+      "verifier_symbols": {
+        "src::lib::storage.test::todos_persist_roundtrip::restores_exactly_what_was_saved": {
+          "file": "src/lib/storage.test.ts",
+          "body_hash": "05c38b8312ce0544131b3e8fe4569703aecafd1104d7bc9b323c8814b8fb957f"
+        },
+        "src::lib::storage.test::todos_persist_roundtrip::returns_empty_list_on_corrupted_json": {
+          "file": "src/lib/storage.test.ts",
+          "body_hash": "6206dad8e55efdca4ef04cc62929bfb638150cb212dcadf26fb59dee3627e5c4"
+        }
+      }
+    },
+    "component.core": {
+      "signatures": {
+        "src::App::App": {
+          "file": "src/App.tsx",
+          "signature_hash": "89a0d7ea3cb0e2476a5cd70ddd748c32c3578d2c6c49060ccfb3015783fdf189"
+        }
+      }
+    },
+    "component.ui": {
+      "signatures": {
+        "src::components::TodoForm::TodoForm": {
+          "file": "src/components/TodoForm.tsx",
+          "signature_hash": "10dfad5b73a31a25ef0dc0b2a705fb04bc203890d105239464a562061b1235d7"
+        },
+        "src::components::TodoItem::TodoItem": {
+          "file": "src/components/TodoItem.tsx",
+          "signature_hash": "b4a6f384dffdab622ec0479d0a31f9be5c8f8b5a8c70bc17e26f8610ceacfaf2"
+        },
+        "src::components::TodoList::TodoList": {
+          "file": "src/components/TodoList.tsx",
+          "signature_hash": "4be13669f478671284cd5d0621889074204c46f3f2bca80319a95220cfe8ebd9"
+        }
+      }
+    },
+    "interface.todo_store_api": {
+      "signatures": {
+        "src::hooks::useTodos::useTodos": {
+          "file": "src/hooks/useTodos.ts",
+          "signature_hash": "0152ba268715881aa737ab3a7834d0f61c599c880f6915e5efb3e23efdbd44f1"
+        }
+      }
+    },
+    "operation.store::mutate": {
+      "signatures": {
+        "src::hooks::useTodos::useTodos": {
+          "file": "src/hooks/useTodos.ts",
+          "signature_hash": "0152ba268715881aa737ab3a7834d0f61c599c880f6915e5efb3e23efdbd44f1"
+        }
+      }
+    },
+    "operation.store::persist": {
+      "signatures": {
+        "src::lib::storage::saveTodos": {
+          "file": "src/lib/storage.ts",
+          "signature_hash": "0dd3e20666234938979d870effeefd36f88e51ade94552dc2bb403bf91bfa436"
+        }
+      }
+    },
+    "operation.store::restore": {
+      "signatures": {
+        "src::lib::storage::loadTodos": {
+          "file": "src/lib/storage.ts",
+          "signature_hash": "7e0d12d06f3ddc4417546e100b538be7c7ab21ac34ddcbed4bea35e89178c06a"
+        }
+      },
+      "labels": {
+        "todo-shape-guard": {
+          "scope_hashes": [
+            "1ec61d12db8ff94931fcc187e6c31d4bb9aed455087b88a902c9df9edf4d0588"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,5 @@
 何をするにして必ず最初にAELのスキルや一次情報を参照してください。
-このプロジェクトでは AEL を最大限活用しながら Vite, TypeScript, React でアプリを作成してください。。
+このプロジェクトでは AEL を最大限活用しながら Vite, TypeScript, React でCRUDを備えたTODOアプリを作成してください。
 
 ## Git コミットのルール
 
